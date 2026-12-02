@@ -3,7 +3,7 @@
 - overall: **PASS**
 
 ## manifest: PASS
-- checked: `468`
+- checked: `469`
 
 ## markdown: PASS
 - stats: `{'chapters': 27, 'displays': 1448, 'tags': 1315, 'images': 131}`
