@@ -1,0 +1,5 @@
+pymupdf==1.28.2
+typst==0.15.0
+translators==6.0.4
+deep-translator==1.11.4
+requests==2.33.1

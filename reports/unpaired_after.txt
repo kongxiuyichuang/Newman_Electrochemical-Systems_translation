@@ -1,0 +1,399 @@
+appB EN-UNPAIRED [36] 1. R.B. Bird, W.E. Stewart, and E.N. Lightfoot, Transport Phenomena, second edition (New York: Wiley, 2002).
+
+appB ZH-UNPAIRED [35] ## 参考文献
+
+appC EN-UNPAIRED [121] $C(IR,J)=$ CR0 $+$ (CIN(IR) -CR0)*dble(NJ-J)/dble(NJ-1) $C(N,J)= 0.0$ ! initialization DO 4 $I=1,NM1$ 4 IF(I.NE.IR) $C(I,J)=$ CIN(I) $JCOUNT=0$ $AMP=0.0$ 5 $JCOUNT=JCOUNT+1$ $J=0$ DO 6 $I=1,N$ DO $6\,\text{K}$=1,N $Y(I,K)=0.0$ 6 $X(I,K)=0.0$ $7\,\text{J}$=J+1 DO 8 $1=1,N$ $G(I)=0.0$ $cold(i,j)=c(i,j
+
+ch10 EN-UNPAIRED [76] Motion in the Field of Gravity.” Acta Physicochimica URSS, 2I (1946), 193-212.
+
+ch10 EN-UNPAIRED [83] 10. A. Frumkin and $V$. Levich, “Dvizhenie tverdykh $i$ zhedkikh metallicheskikh chastits $v$ rastvorakh elektrolitov.
+
+ch10 EN-UNPAIRED [84] $IV$. Maksimumy na krivy tok-napryazhenie kapel’ nogo elektroda,” Zhumal Fizicheskoi Khimii, 21 (1947), 1335-1349.
+
+ch10 ZH-UNPAIRED [82] 10. A. Frumkin and $V$. Levich, “Dvizhenie tverdykh $i$ zhedkikh metallicheskikh chastits $v$ rastvorakh elektrolitov. $IV$. Maksimumy na krivy tok-napryazhenie kapel’ nogo elektroda,” Zhumal Fizicheskoi Khimii, 21 (1947), 1335-1349.
+
+ch11 EN-UNPAIRED [1] INFINITELY DILUTE SOLUTIONS
+
+ch11 EN-UNPAIRED [150] Table 11.1 gives an indication of the magnitudes of ionic diffusion coefficients and mobilities. Ionic mobilities are usually not found directly in the literature; instead values of ionic equivalent conductances are reported. These are related to ionic mobilities by
+
+ch11 EN-UNPAIRED [154] Table 11.1 shows that most ionic diffusion coefficients in aqueous solution are about 1 or $2 \times 10^{-5} cm^{2}/s$. Exceptions are hydrogen ions and hydroxyl ions, for which $D_{i}$ values are 9.3 and $5.3 \times 10^{-5} cm^{2}/s$.
+
+ch11 ZH-UNPAIRED [149] 表 11.1 大体给出了离子扩散系数与迁移率的量级。离子迁移率通常无法直接从文献中查到，文献报道的多是离子当量电导值；离子当量电导与离子迁移率之间的关系为
+
+ch11 ZH-UNPAIRED [153] 表 11.1 表明，水溶液中大多数离子的扩散系数约为 1 或 $2 \times 10^{-5} cm^{2}/s$；氢离子与氢氧根离子例外，其 $D_{i}$ 值分别为 9.3 与 $5.3 \times 10^{-5} cm^{2}/s$。
+
+ch11 ZH-UNPAIRED [238] (a) NaOH
+
+ch12 EN-UNPAIRED [97] Table 12.1 shows, for binary electrolytes, a comparison of the results of the theories for dilute solutions and concentrated solutions. To bring out the similarity, the Nernst-Einstein relation 11.41 has been used in the expression of the transport properties from Section 11.4. The three transport p
+
+ch12 EN-UNPAIRED [194] (a) Let $t_{i}'$ be the transference number of species $i$ relative to the velocity $v'$. Show that the transference numbers of two species $i$ and $j$ relative to the velocities $v$ and $v'$ are related by $t' - t_{i} t_{j}' - t_{j}$ $^{i} =$ .
+
+ch12 EN-UNPAIRED [195] $z_{i}c_{i} z_{j}c_{j}$
+
+ch12 EN-UNPAIRED [196] (b) For a binary electrolyte, show that $t^{+} c_{0}t^{0}$ $^{0} = -^{+}$ , $z_{0} z_{+}c_{+}$ thus demonstrating that the ratio $t_{i}/z_{i}$ is not always zero for a neutral species. Here $t_{0}^{+}$ is the transference number of the solvent relative to the cation velocity.
+
+ch12 EN-UNPAIRED [197] (c) Show for a binary electrolytic solution that 1 $M_{e}\mathcal{D} c_{T} \mathbf{i} M_{+}t_{+}^{0} M_{-}t_{-}^{0}$ $\mathbf{v} - \mathbf{v} = [- c\nabla\mu +$ ( $+$ )] , $^{0} \rho \nu RT c_{0}^{e} F z_{+} z_{-}$ where $v$ is the mass-average velocity, and derive the relation between $t_{+}$ and $
+
+ch12 EN-UNPAIRED [207] 12.7 Use the result of Problem 12.2(a) to show that $t_{i}^{0}$ in equation 12.66 can be replaced by the transference numbers relative to any reference velocity; that is, show that $t t'$ $\sum^{i} \nabla\mu = \sum^{i} \nabla\mu$ .
+
+ch12 EN-UNPAIRED [208] $_{i} z_{i}^{i}_{i} z_{i}^{i}$
+
+ch12 EN-UNPAIRED [210] 12.9 Derive equation 12.17 from equation 12.14 using also the continuity equation $\partial\rho$ $+ \nabla \cdot (\rho\mathbf{v}) = 0$ $\partial t$ (see equation 15.2) and the expression for $v - v_{0}$ in Problem 12.2(c).
+
+ch12 EN-UNPAIRED [211] 12.10 Show that $1 - d ln c_{0}/d ln c$ appearing in equation 12.13 can also be written as $\rho d ln \rho$ 1 (1 $-$ ) $=$ .
+
+ch12 EN-UNPAIRED [212] $c_{0}M_{0} d ln c c_{0}V_{0}$ Appendix A may be helpful here. (See also Problem 2.1.)
+
+ch12 EN-UNPAIRED [213] 12.11 Develop the generalized form of Ohm’s law for a concentrated binary electrolyte using the quasi-electrostatic potential rather than the potential of a reference electrode. You may use the shorthand notation of $f_{i,n}$, where $f_{i,n}$ is defined by $z_{i}$ $ln f = ln f - ln f$ , $^{i,n}^{i} 
+
+ch12 ZH-UNPAIRED [97] 表 12.1 就二元电解质比较了稀溶液理论与浓溶液理论的结果。为便于比较，在表述第 11.4 节的输运性质时采用了 Nernst–Einstein 关系 11.41。浓溶液理论的三个输运性质 $\mathcal{D}_{0+}, \mathcal{D}_{0-}$、$\mathcal{D}_{+-}$ 可由 $D, \kappa$ 与 $t_{+}^{0}$ 的三组独立测量值计算为浓度的函数（见第 14.2 节）。
+
+ch12 ZH-UNPAIRED [194] (a) 令 $t_{i}'$ 为物种 $i$ 相对于速度 $v'$ 的迁移数。证明：两个物种 $i$ 和 $j$ 相对于速度 $v$ 和 $v'$ 的迁移数满足 $\frac{t_{i}' - t_{i}}{z_{i}c_{i}} = \frac{t_{j}' - t_{j}}{z_{j}c_{j}}$。
+
+ch12 ZH-UNPAIRED [195] (b) 对于二元电解质，证明 $\frac{t_{0}^{+}}{z_{0}} = -\frac{c_{0}t_{+}^{0}}{z_{+}c_{+}}$，从而说明对于中性物种，比值 $t_{i}/z_{i}$ 并不总是零。这里 $t_{0}^{+}$ 是溶剂相对于阳离子速度的迁移数。
+
+ch12 ZH-UNPAIRED [196] (c) 对于二元电解质溶液，证明 $\mathbf{v} - \mathbf{v}_{0} = \frac{1}{\rho}\left[-\frac{M_{e}\mathcal{D}}{\nu RT}\frac{c_{T}}{c_{0}}c\nabla\mu_{e} + \frac{\mathbf{i}}{F}\left(\frac{M_{+}t_{+}^{0}}{z_{+}} + \frac{M_{-}t_{-}^{0}}{z_{-}}\right)\right]$，其中 $v$ 是质量平均速度，并导出下文方程 12.17 给出的 $t_{+}$ 与 $t_{+}^{0}$ 之间的关系。
+
+ch12 ZH-UNPAIRED [206] 12.7 利用习题 12.2(a) 的结果，证明方程 12.66 中的 $t_{i}^{0}$ 可以用相对于任意参考速度的迁移数代替；也就是说，证明 $\sum_{i}\frac{t_{i}}{z_{i}}\nabla\mu_{i} = \sum_{i}\frac{t_{i}'}{z_{i}}\nabla\mu_{i}$。
+
+ch12 ZH-UNPAIRED [208] 12.9 除连续性方程 $\frac{\partial\rho}{\partial t} + \nabla\cdot(\rho\mathbf{v}) = 0$（见方程 15.2）外，还利用习题 12.2(c) 中 $v - v_{0}$ 的表达式，由方程 12.14 导出方程 12.17。
+
+ch12 ZH-UNPAIRED [209] 12.10 证明方程 12.13 中出现的 $1 - d\ln c_{0}/d\ln c$ 也可写成 $\frac{\rho}{c_{0}M_{0}}\left(1 - \frac{d\ln\rho}{d\ln c}\right) = \frac{1}{c_{0}V_{0}}$。此处可参考附录 A（另见习题 2.1）。
+
+ch12 ZH-UNPAIRED [210] 12.11 用准静电位而非参比电极电位，建立浓二元电解质欧姆定律的广义形式。可以使用 $f_{i,n}$ 的简写记号，其中 $f_{i,n}$ 由 $\ln f_{i,n} = \ln f_{i} - \frac{z_{i}}{z_{n}}\ln f_{n}$ 定义；但要注意，由于只有两种离子，可能会带来一些简化。
+
+ch14 EN-UNPAIRED [1] TRANSPORT PROPERTIES
+
+ch14 EN-UNPAIRED [72] Table 14.1 gives examples of systems with various numbers of components and species as well as the number and classification of transport properties. These represent materials of increasing complexity, adding one more species with each line and alternating between electrically neutral materials and 
+
+ch14 EN-UNPAIRED [129] Balsara, “Comparing Cycling Characteristics of Symmetric Lithium-Polymer-Lithium Cells with Theoretical Predictions,” Journal of the Electrochemical Society, 165 (2018), A3014-A3021.
+
+ch14 EN-UNPAIRED [131] 14. $D$. A. $G$. Bruggeman, “Berechnung verschiedener physikalischer Konstanten von heterogenen Substanzen.
+
+ch14 EN-UNPAIRED [132] $I$. Dielektrizitatskonstanten und Leitfiihigkeiten derMischkorper aus isotropen Substanzen,” Annalen der Physik, ser. 5, 24 (1935), 636-664.
+
+ch14 ZH-UNPAIRED [71] 表 14.1 给出了具有不同组分数与物种数的体系示例，以及输运性质的数目与分类。这些材料代表了递增的复杂性：每增加一行就多引入一种物种，并在电中性材料与导电材料之间交替。表中第二项，除铜导线之外，还应提到 NaCl 之类的熔融盐或纯离子液体；在这三种情形中都不存在相互扩散。熔融 NaCl 的阳离子迁移数是 1 还是 0，取决于以阴离子速度还是阳离子速度作为参考，这一数值本身并无实际意义。过去在这方面曾有争议：人们声称能够测量单一熔融盐的迁移数，而实际上所测的是相对于另一介质（例如烧结玻璃片）的迁移数。表中第四项为硫酸溶液；另一个例子是具有共同离子的两种盐或离子液体的熔融混合物，如 NaCl 与
+
+ch14 ZH-UNPAIRED [129] 14. $D$. A. $G$. Bruggeman, “Berechnung verschiedener physikalischer Konstanten von heterogenen Substanzen. $I$. Dielektrizitatskonstanten und Leitfiihigkeiten derMischkorper aus isotropen Substanzen,” Annalen der Physik, ser. 5, 24 (1935), 636-664.
+
+ch15 EN-UNPAIRED [329] 3. J. Newman, “Transport Processes in Electrolytic Solutions,” in C. W. Tobias, ed., Advances in Electrochemistry and Electrochemical Engineering, Vol. 5 (Wiley, 1967).
+
+ch16 EN-UNPAIRED [1] FUNDAMENTAL EQUATIONS
+
+ch17 EN-UNPAIRED [1] CONVECTIVE-TRANSPORT PROBLEMS
+
+ch17 EN-UNPAIRED [301] 17.1 The equation of convective diffusion for mass transfer in laminar flow in an annulus is given by equation 17.20. Neglect the axial diffusion term in the following analysis. The velocity profile is given by $v_{z} = Cr^{2} + B ln r +$ A.
+
+ch17 EN-UNPAIRED [302] The constants A and $B$ can be selected so that the velocity vanishes at $r = \kappa R$ and $r = R$:
+
+ch17 EN-UNPAIRED [303] $1 - \kappa^{2} 1 - \kappa^{2}$ $B = -CR^{2}$ ( ) , A $= CR^{2} (-1 + ln R)$ .
+
+ch17 EN-UNPAIRED [304] $ln(1/\kappa) ln(1/\kappa)$ The average velocity in the annulus is then given by $CR^{2} 1 - \kappa^{2}$ $\langle v\rangle =$ ( $- 1 - \kappa^{2}$) .
+
+ch17 EN-UNPAIRED [305] 2 $ln(1/\kappa)$
+
+ch17 EN-UNPAIRED [306] (a) Show that the velocity profile near the outer wall $r = R$ can be expressed as $y y^{2}$ $v = \beta y [1 - \gamma +$ O ( )] $^{z}^{0}^{0} R R^{2}$ where $y = R - r$ is the distance from the wall, and $4\langle v\rangle 1 - \kappa 1 - \kappa^{2} - 2 ln(1/\kappa)$ $\beta_{0} = \phi_{0}, \phi_{0} =
+
+ch17 EN-UNPAIRED [307] $1 - \kappa^{2} - 2 ln(1/\kappa)$
+
+ch17 EN-UNPAIRED [308] (b) Show that the velocity profile near the inner wall $r = \kappa R$ can be expressed as $y y^{2}$ $v = \beta y [1 - \gamma +$ O ( )] $^{z}^{i}^{i} R R^{2}$ where $y = r - \kappa R$ is the distance from the wall, and $4\langle v\rangle \kappa - 1 1 - \kappa^{2} - 2\kappa^{2} ln(1/\kappa)$ $\beta_{i
+
+ch17 EN-UNPAIRED [309] $1 - \kappa^{2} - 2\kappa^{2} ln(1/\kappa)$
+
+ch17 EN-UNPAIRED [310] (c) By the substitution $\beta_{i} 9zD_{i} c_{i} - c_{0}$ $\eta = y($ ) , $Z =$ ( ) , $\Theta =$ , $9D_{i}z \beta_{i}R^{3} c_{b} - c_{0}$ transform the equation of convective diffusion for the diffusion layer near the inner electrode to $\partial\Theta \partial\Theta \partial^{2}\Theta Z \partial\Th
+
+ch17 EN-UNPAIRED [311] $^{i} \partial Z \partial\eta \partial\eta^{2} \kappa + \eta Z \partial\eta$ The boundary conditions for this equation are $\Theta = 0$ at $\eta = 0, \Theta = 1$ at $\eta = \infty$
+
+ch17 EN-UNPAIRED [313] By substituting this form into the equation of part (c), expanding for small values of $Z$, and setting the coefficient of each power of $Z$ equal to zero, show that $\Theta_{0}$ and $\Theta_{1}$ satisfy the equations $\Theta_{0}^{''} + 3\eta^{2}\Theta_{0}' = 0$.
+
+ch17 EN-UNPAIRED [314] $\Theta^{''} + 3\eta^{2}\Theta' - 3\eta\Theta = (3\gamma \eta^{3} -$ ) $\Theta'$ .
+
+ch17 EN-UNPAIRED [315] $^{1}^{1}^{1}^{i} \kappa^{0}$
+
+ch17 EN-UNPAIRED [316] (e) Show that the appropriate solutions of the equations of part (d) are $1^{\eta}$ $\Theta_{0} = \int e^{-x^{3}} dx$, $\Gamma(4/3)_{0}$ $\gamma_{i}/5 2\gamma_{i} - 5/\kappa^{\infty}$ $\Theta_{1} = \eta^{2}e^{-\eta^{3}} - \eta \int e^{-x^{3}} dx$, $\Gamma(4/3) 10\Gamma(4/3)_{\eta}$ so that 1 $2\gamm
+
+ch17 EN-UNPAIRED [317] $^{0} \Gamma(4/3)^{1}$ 10
+
+ch17 EN-UNPAIRED [318] (f) Show that the average Nusselt number for the inner electrode is $\phi_{i}ReScd_{e}^{1/3} 2\gamma_{i} - 5/\kappa L^{1/3}$ Nu $= 1.6151($ ) $- (1 - \kappa) -$ O( ) .
+
+ch17 EN-UNPAIRED [319] $^{avg} L$ 5 $d_{e}ReSc$
+
+ch17 EN-UNPAIRED [320] (g) In a similar manner, show that the average Nusselt number for the outer electrode is $\phi_{0}ReScd_{e} 2\gamma_{0} + 5 L^{1/3}$ Nu $= 1.6151($ ) $- (1 - \kappa) +$ O( ) .
+
+ch17 EN-UNPAIRED [321] $^{avg} L$ 5 $d_{e}ReSc$
+
+ch17 EN-UNPAIRED [322] (h) Show that as $\kappa$ approaches 1, both $\gamma_{i}$, and $\gamma_{0}$ approach 1/(1 $- \kappa$) and the average Nusselt number for flow between two plane electrodes can be expressed as $ReScd_{e}^{1/3} L^{1/3}$ Nu $= 1.8488($ ) $- 0.4 +$ O( ) .
+
+ch17 EN-UNPAIRED [323] $^{avg} L d_{e}ReSc$ Estimate the error in equation 17.58 when $L = 0.005ReScd_{e}$.
+
+ch17 EN-UNPAIRED [324] (i) Show that $\gamma_{0} approaches_{2}^{1}$ as $\kappa$ approaches zero and that the average Nusselt number for a circular pipe can be expressed as $ReScd_{e}^{1/3} L^{1/3}$ Nu $= 1.6151($ ) $- 1.2 +$ O( ) .
+
+ch17 EN-UNPAIRED [325] $^{avg} L d_{e}ReSc$ (Compare equation 17.45.)
+
+ch17 EN-UNPAIRED [326] (j) Show that as $\kappa$ approaches zero, $\gamma_{i}$ approaches $1/2\kappa$ and $\phi_{i}$ approaches $1/2\kappa ln(1/\kappa)$.
+
+ch17 EN-UNPAIRED [336] (b) Show that the total current to an axisymmetric electrode obeying equation 17.72 is $nFc_{\infty} \pi^{L}$ $I = [9D_{i} \int \mathcal{R}√\mathcal{R}\beta dx]$ .
+
+ch17 EN-UNPAIRED [338] (c) Show that the total current to an axisymmetric electrode obeying equation 17.92 is $nFD_{i}c_{\infty} g(\rho_{\infty} - \rho_{0})^{L}$ $I = 1.341$ [ ] $\pi[\int (\mathcal{R}^{4}$ sin $\epsilon)^{1/3}dx]$ .
+
+ch17 EN-UNPAIRED [340] 17.7 One can derive limiting-current expressions for the binary electrolyte by writing $(1/c_{\infty})\partial c_{i}/\partial y$ at $y = 0$ from the results given for solutions with supporting electrolyte. With $D_{i}$ replaced by $D$, the same expression must apply to $(1/c_{\infty})\partial c/\par
+
+ch17 EN-UNPAIRED [342] 17.8 Equation 17.95 involves a Stieltjes integral and should perhaps be written as $\partial c_{i}$ || $√\mathcal{R}\beta^{x_{0}=x} dc_{0}$ ||| $= - \int$ .
+
+ch17 EN-UNPAIRED [425] John Wiley, 2002).
+
+ch17 EN-UNPAIRED [458] 34. Andreas Acrivos, “Solution of the Laminar Boundary Layer Energy Equation at High Prandtl Numbers,” Physics of Fluids, 3 (1960), 657-658.
+
+ch17 ZH-UNPAIRED [300] 17.1 环隙内层流中传质的对流扩散方程由方程 17.20 给出。以下分析中忽略轴向扩散项。速度分布由 $v_{z} = Cr^{2} + B\ln r + A$ 给出。
+
+ch17 ZH-UNPAIRED [301] 可以选择常数 $A$ 和 $B$，使得速度在 $r = \kappa R$ 和 $r = R$ 处为零：
+
+ch17 ZH-UNPAIRED [302] $B = -CR^{2}\left(\frac{1 - \kappa^{2}}{\ln(1/\kappa)}\right)$，$A = CR^{2}\left(-1 + \frac{1 - \kappa^{2}}{\ln(1/\kappa)}\ln R\right)$。
+
+ch17 ZH-UNPAIRED [303] 环隙内的平均速度则为 $⟨ v⟩ = \frac{CR^{2}}{2}\left(\frac{1 - \kappa^{2}}{\ln(1/\kappa)} - 1 - \kappa^{2}\right)$。
+
+ch17 ZH-UNPAIRED [304] (a) 证明外壁 $r = R$ 附近的速度分布可表示为 $v_{z} = \beta_{0}y[1 - \gamma_{0}\frac{y}{R} + O(\frac{y^{2}}{R^{2}})]$，其中 $y = R - r$ 为距壁面的距离，且 $\beta_{0} = \frac{4⟨ v⟩}{(1 - \kappa)R}\phi_{0}$，$\phi_{0} = \frac{1 - \kappa}{2}\frac{1 - \kappa^{2} - 2\ln(1/\kappa)}{1 - \kappa^{2} - (1 + \kappa^{2})\ln(1/\kappa)}$，$2\
+
+ch17 ZH-UNPAIRED [305] (b) 证明内壁 $r = \kappa R$ 附近的速度分布可表示为 $v_{z} = \beta_{i}y[1 - \gamma_{i}\frac{y}{R} + O(\frac{y^{2}}{R^{2}})]$，其中 $y = r - \kappa R$ 为距壁面的距离，且 $\beta_{i} = \frac{4⟨ v⟩}{(1 - \kappa)R}\phi_{i}$，$\phi_{i} = \frac{\kappa - 1}{2\kappa}\frac{1 - \kappa^{2} - 2\kappa^{2}\ln(1/\kappa)}{1 - \kappa^{2} - (1 + 
+
+ch17 ZH-UNPAIRED [306] (c) 通过替换 $\eta = y(\frac{\beta_{i}}{9D_{i}z})^{1/3}$，$Z = (\frac{9zD_{i}}{\beta_{i}R^{3}})^{1/3}$，$\Theta = \frac{c_{i} - c_{0}}{c_{b} - c_{0}}$，将内电极附近扩散层的对流扩散方程转换为 $3\eta[1 - \gamma_{i}\eta Z + O(\eta^{2}Z^{2})](Z\frac{\partial\Theta}{\partial Z} - \eta\frac{\partial\Theta}{\partial\eta}) = \frac{\
+
+ch17 ZH-UNPAIRED [307] 该方程的边界条件为：$\eta = 0$ 处 $\Theta = 0$，$\eta = \infty$ 处 $\Theta = 1$。
+
+ch17 ZH-UNPAIRED [309] 将这一形式代入 (c) 部分的方程，按 $Z$ 的小值展开，并令 $Z$ 的各次幂的系数为零，即可证明 $\Theta_{0}$ 与 $\Theta_{1}$ 满足方程 $\Theta_{0}^{''} + 3\eta^{2}\Theta_{0}^{′} = 0$。
+
+ch17 ZH-UNPAIRED [310] $\Theta_{1}^{''} + 3\eta^{2}\Theta_{1}^{′} - 3\eta\Theta_{1} = (3\gamma_{i}\eta^{3} - \frac{1}{\kappa})\Theta_{0}^{′}$。
+
+ch17 ZH-UNPAIRED [311] (e) 证明第 (d) 部分方程的适当解为 $\Theta_{0} = \frac{1}{\Gamma(4/3)}\int_{0}^{\eta}e^{-x^{3}}dx$，$\Theta_{1} = \frac{\gamma_{i}/5}{\Gamma(4/3)}\eta^{2}e^{-\eta^{3}} - \frac{2\gamma_{i} - 5/\kappa}{10\Gamma(4/3)}\eta\int_{\eta}^{\infty}e^{-x^{3}}dx$，从而得到 $\Theta_{0}^{′}(0) = \frac{1}{\Gamma(4/3)}$ 和 $\Theta_{1}
+
+ch17 ZH-UNPAIRED [312] (f) 证明内电极的平均 Nusselt 数为 $Nu_{avg} = 1.6151(\frac{\phi_{i}ReScd_{e}}{L})^{1/3} - (1 - \kappa)\frac{2\gamma_{i} - 5/\kappa}{5} - O((\frac{L}{d_{e}ReSc})^{1/3})$。
+
+ch17 ZH-UNPAIRED [313] (g) 用类似方法证明外电极的平均 Nusselt 数为 $Nu_{avg} = 1.6151(\frac{\phi_{0}ReScd_{e}}{L})^{1/3} - (1 - \kappa)\frac{2\gamma_{0} + 5}{5} + O((\frac{L}{d_{e}ReSc})^{1/3})$。
+
+ch17 ZH-UNPAIRED [314] (h) 证明当 $\kappa$ 趋近于 1 时，$\gamma_{i}$ 和 $\gamma_{0}$ 都趋近于 $1/(1 - \kappa)$，两平面电极之间流动的平均 Nusselt 数可表示为 $Nu_{avg} = 1.8488(\frac{ReScd_{e}}{L})^{1/3} - 0.4 + O((\frac{L}{d_{e}ReSc})^{1/3})$。
+
+ch17 ZH-UNPAIRED [315] 估计 $L = 0.005ReScd_{e}$ 时方程 17.58 中的误差。
+
+ch17 ZH-UNPAIRED [316] (i) 证明当 $\kappa$ 趋近于零时 $\gamma_{0}$ 趋近于 $1/2$，且圆管内流动的平均 Nusselt 数可表示为 $Nu_{avg} = 1.6151(\frac{ReScd_{e}}{L})^{1/3} - 1.2 + O((\frac{L}{d_{e}ReSc})^{1/3})$。
+
+ch17 ZH-UNPAIRED [317] （比较方程 17.45。）
+
+ch17 ZH-UNPAIRED [318] (j) 证明当 $\kappa$ 趋近于零时，$\gamma_{i}$ 趋近于 $1/2\kappa$，$\phi_{i}$ 趋近于 $1/2\kappa\ln(1/\kappa)$。
+
+ch17 ZH-UNPAIRED [328] $$ I = \frac{nFc_{\infty}}{s_{i}\Gamma(4/3)}\frac{\pi}{3}\left[9D_{i}\int_{0}^{L}\mathcal{R}\sqrt{\mathcal{R}\beta}dx\right]^{2/3}. $$
+
+ch17 ZH-UNPAIRED [330] $$ I = 1.341\frac{nFD_{i}c_{\infty}}{s_{i}}\left[\frac{g(\rho_{\infty} - \rho_{0})}{\rho_{\infty}D_{i}\nu}\right]^{1/4}\pi\left[\int_{0}^{L}(\mathcal{R}^{4}\sin\epsilon)^{1/3}dx\right]^{3/4}. $$
+
+ch17 ZH-UNPAIRED [332] $$ i_{n} = -\frac{z_{+}\nu_{+}FDc_{\infty}}{1 - t_{+}}\frac{0.0791}{d_{R}}\left(\frac{\Omega d_{R}^{3}}{2\nu d_{L}}\right)^{0.70}\left(\frac{\nu}{D}\right)^{0.356}. $$
+
+ch17 ZH-UNPAIRED [334] $$ \frac{\partial c_{i}}{\partial y}|_{y=0} = -\frac{\sqrt{\mathcal{R}\beta}}{\Gamma(4/3)}\int_{x_{0}=0}^{x_{0}=x}\frac{dc_{0}}{\left(9D_{i}\int_{x_{0}}^{x}\mathcal{R}\sqrt{\mathcal{R}\beta}dx\right)^{1/3}}. $$
+
+ch18 EN-UNPAIRED [294] 10. Milton Abramowitz and Irene A. Stegun, eds., Handbook of Mathematical Functions, (Washington, DC:
+
+ch18 ZH-UNPAIRED [38] 溶液中的等势线与电流线如图 18.4 所示。同样，等势线在电极边缘附近密集；在该点电流密度为无穷大，且在靠近该点处与距边缘距离的平方根成反比。电流分布只与几何因素有关，而对无穷远处半球形对电极的电阻为
+
+ch18 ZH-UNPAIRED [39] $$
+R = \frac{1}{4\kappa r_{0}}. \tag{18.9}
+$$
+
+ch20 EN-UNPAIRED [1] CONCENTRATION OVERPOTENTIAL
+
+ch21 EN-UNPAIRED [97] 21.1 Suppose that we wish to treat the current distribution in an electrochemical system involving a redox reaction and an excess of supporting electrolyte. Use equation 17.96 to show that the product concentration at the surface can be related to that of the reactant according to $c_{40} - c_{4\inf
+
+ch21 EN-UNPAIRED [98] $^{c} F c_{R0} D_{4} c_{R0}$ These results mean that only one diffusion-layer equation of the form 21.12 need be solved for each diffusion layer.
+
+ch21 EN-UNPAIRED [99] 21.2 For the rotating-disk electrode, show that the parameter $N$ can be given as 4 $ZFr_{0}$ $N = -\Gamma$ ( ) $i$ , 3 $RT\kappa_{\infty}^{lim}$ thus substantiating that it is a dimensionless limiting-current density.
+
+ch21 EN-UNPAIRED [101] $r^{2}$ $v_{z} = 2\langle v_{z}\rangle$ (1 $-$ ) , $v_{r} = v = 0$, $R^{2}^{\theta}$ with an average velocity of $5\,\text{cm/s}$. The solution contains $0.5\,\text{M}$ $CuSO_{4}$ and $1.5\,\text{M}$ $H_{2}SO_{4}$.
+
+ch21 ZH-UNPAIRED [97] 21.1 假设我们希望处理一个涉及氧化还原反应和过量支持电解质的电化学系统中的电流分布。试用方程 17.96 证明，表面产物浓度与反应物浓度可按 $\frac{c_{40} - c_{4\infty}}{c_{R0} - c_{R\infty}} = \frac{s_{4}}{s_{R}}\left(\frac{D_{R}}{D_{4}}\right)^{2/3}$ 相关联（比较方程 19.19），其中反应产物标记为组分 4。再用这一结果证明，根据方程 20.17，对于铁氰化物与亚铁氰化物等摩尔溶液中的铁氰化物还原，浓差过电位可表示为 $\eta_{c} = -\frac{RT}{F}\ln\
+
+ch21 ZH-UNPAIRED [99] 21.2 对于旋转圆盘电极，证明参数 $N$ 可以表示为 $N = -\Gamma\left(\frac{4}{3}\right)\frac{ZFr_{0}}{RT\kappa_{\infty}}i_{\lim}$ ，从而证明它是一个无量纲的极限电流密度。
+
+ch21 ZH-UNPAIRED [100] 21.3 本节更详细地考虑习题 18.3 中电路板孔内的电镀。镀槽中的对流使孔内的流动可很好地按 Poiseuille 流近似：
+
+ch21 ZH-UNPAIRED [101] $v_{z} = 2⟨v_{z}⟩\left(1 - \frac{r^{2}}{R^{2}}\right)$， $v_{r} = v_{\theta} = 0$ ，平均速度为 $5\,\text{cm/s}$ 。溶液中含有 $0.5\,\text{M}$ $CuSO_{4}$ 和 $1.5\,\text{M}$ $H_{2}SO_{4}$ 。
+
+ch22 EN-UNPAIRED [225] ![Figure 22.17: Comparison of model and experimental results for the potential of the FeS2 electrode in a LiAl-FeS2 cell, relative to a LiAl (\alpha-\beta) reference electrode (450^\circC, 50mA/cm2, xL0iCl = 0.68). The reversible, thermodynamic potential is also shown in order to display more clearl
+
+ch22 EN-UNPAIRED [226] and Newman 1987.[35] Reproduced with permission of The Electrochemical Society, Inc.
+
+ch22 EN-UNPAIRED [380] - $\nu$ square root of dimensionless exchange current (see equation 22.25) or kinematic viscosity,
+
+ch22 EN-UNPAIRED [381] - $cm^{2}/s$
+
+ch22 EN-UNPAIRED [382] - $\rho_{i}$ density of a solid phase of species $i, g/cm^{3}$
+
+ch22 EN-UNPAIRED [391] 5. $D$. A. $G$. Bruggeman, “Berechnung verschiedener physikalischer Konstanten von heterogenen Substanzen.
+
+ch22 EN-UNPAIRED [392] $I$. Dielektrizitätskonstanten und Leitfähigkeiten der Mischkörper aus isotropen Substanzen,” Annalen der Physik, ser. 5, 24 (1935), 636-664.
+
+ch22 EN-UNPAIRED [426] The Electrochemical Society, 1979), pp. 39-49.
+
+ch22 EN-UNPAIRED [428] Carberry and Arvind Varma, eds., Chemical Reaction and Reactor Engineering (New York: Marcel Dekker, 1987), pp. 923-972.
+
+ch22 EN-UNPAIRED [436] 47. $R$. Byron Bird, Warren $E$. Stewart, and Edwin $N$. Lightfoot, Transport Phenomena, 2nd edition (New York:
+
+ch22 EN-UNPAIRED [437] Wiley, 2002), $p$. 441.
+
+ch22 ZH-UNPAIRED [225] ![Figure 22.17: Comparison of model and experimental results for the potential of the FeS2 electrode in a LiAl-FeS2 cell, relative to a LiAl (\alpha-\beta) reference electrode (450^\circC, 50mA/cm2, x⁰LiCl = 0.68). The reversible, thermodynamic potential is also shown in order to display more clearl
+
+ch22 ZH-UNPAIRED [379] - $\nu$ 无量纲交换电流的平方根（见方程 22.25），或运动黏度， $cm^{2}/s$
+
+ch22 ZH-UNPAIRED [380] - $\rho_{i}$ 物种 $i$ 的固相密度， $g/cm^{3}$
+
+ch22 ZH-UNPAIRED [389] 5. $D$. A. $G$. Bruggeman, “Berechnung verschiedener physikalischer Konstanten von heterogenen Substanzen. $I$. Dielektrizitätskonstanten und Leitfähigkeiten der Mischkörper aus isotropen Substanzen,” Annalen der Physik, ser. 5, 24 (1935), 636-664.
+
+ch22 ZH-UNPAIRED [431] 47. $R$. Byron Bird, Warren $E$. Stewart, and Edwin $N$. Lightfoot, Transport Phenomena, 2nd edition (New York: Wiley, 2002), $p$. 441.
+
+ch23 EN-UNPAIRED [230] (b) Calculate $n$ and $p$ for the two doping levels. If these two doping levels correspond to the regions in Figure 23.4, relate the overall band bending to a formula such as $RT n_{right} RT p_{left}$ $\Delta\Phi = ln = ln$ .
+
+ch23 EN-UNPAIRED [231] $F n_{left} F p_{right}$
+
+ch23 EN-UNPAIRED [243] 23.5 (a) By substitution of N(E) and $N_{c}$ from Problem 23.1 and f(E) from equation 23.1 into equation 23.2, show that the electron concentration can be expressed as $n 2^{\infty}$ √x $dx$ $= \int$ , $N_{c} √\pi_{0} 1 + Be^{x}$ where $B = exp[(E_{c} - E_{f})/kT]$ and hence (from the definition 23.
+
+ch23 EN-UNPAIRED [244] $^{e^{-}} nB_{xdx}^{\infty√}$ $2B\int_{1+Be^{x}}$
+
+ch23 EN-UNPAIRED [321] Governing Equations,” Journal of the Electrochemical Society, 131 (1984), 2569-2574.
+
+ch23 EN-UNPAIRED [323] Effect of System Parameters on Current-Potential Curves,” Journal of the Electrochemical Society, 131 (1984), 2574-2582.
+
+ch23 EN-UNPAIRED [325] Optimization of Cell Configurations,” Journal of the Electrochemical Society, 131 (1984), 2582-2589.
+
+ch23 ZH-UNPAIRED [230] (b) 计算这两种掺杂水平下的 $n$ 和 $p$ 。如果这两个掺杂水平对应于图 23.4 中的两个区域，试把总的能带弯曲表示为形如 $\Delta\Phi = \frac{RT}{F}\ln\frac{n_{right}}{n_{left}} = \frac{RT}{F}\ln\frac{p_{left}}{p_{right}}$ 的公式。
+
+ch23 ZH-UNPAIRED [242] 23.5 (a) 将习题 23.1 中的 N(E) 和 $N_{c}$ 以及方程 23.1 中的 f(E) 代入方程 23.2，试证明电子浓度可表示为 $n/N_{c} = \frac{2}{\sqrt{\pi}}\int_{0}^{\infty}\frac{\sqrt{x}dx}{1+Be^{x}}$ ，其中 $B = \exp[(E_{c} - E_{f})/kT]$ ，并由此证明（根据 $f_{e^{-}}$ 的定义 23.3）[11] $f_{e^{-}} = \frac{N_{c}}{nB} = \frac{\sqrt{\pi}}{2B\int_{0}^{\infty}\frac{\
+
+ch24 EN-UNPAIRED [219] 12. $H$. A. Kramers, Physikalische Zeitschrift, 30 (1929), 522. Also Collected Scientific Papers (Amsterdam:
+
+ch24 EN-UNPAIRED [220] North-Holland Publishing Co., 1956), $p$. 347.
+
+ch24 ZH-UNPAIRED [219] 12. $H$. A. Kramers, Physikalische Zeitschrift, 30 (1929), 522. Also Collected Scientific Papers (Amsterdam: North-Holland Publishing Co., 1956), $p$. 347.
+
+ch2 EN-UNPAIRED [295] Table 2.1 gives values of $(\mu_{Cl-}^{\beta} - \mu_{Cl-}^{\delta})/F$ for $K_{sp} = 10^{-10}(mol/kg)^{2}$, calculated by a method[6] to be outlined in Section 6.5. Values obtained from equations 2.104 and 2.105 are given for comparison. From Table 2.1, one can see that the effect of the sparingly s
+
+ch2 EN-UNPAIRED [370] Table 2.3 gives additional values of standard electrode potentials in aqueous solutions at $25^\circ\text{C}$. Detailed expressions for $FU^{\theta}$, as given in Table 2.2, are not given here. The reader can reproduce them by reference to the examples in Table 2.2. Latimer[12] prepared the classic 
+
+ch2 EN-UNPAIRED [521] McGraw-Hill, 1961), pp. 313 and 300. 4. $V$. Vitagliano and P. A. Lyons, “Diffusion in Aqueous Acetic Acid Solutions,” Journal of the American Chemical Society, 78 (1956), 4538-4542. 5. W. $H$. Smyrl and C. W. Tobias, “The Effect of Diffusion of a Sparingly Soluble Salt on the EMF of a Cell without 
+
+ch2 ZH-UNPAIRED [295] 表 2.1 给出了 $K_{sp} = 10^{-10}(mol/kg)^{2}$ 时 $(\mu_{Cl-}^{\beta} - \mu_{Cl-}^{\delta})/F$ 的数值，这些数值系按第 6.5 节将要介绍的方法 [6] 算得；作为对比，表中还列出了由方程 2.104 与 2.105 得到的结果。由表 2.1 可见，当电解质本体浓度与溶度积的平方根处于同一数量级时，难溶盐对电池电位的影响便变得显著。
+
+ch2 ZH-UNPAIRED [370] 表 2.3 给出了 $25^\circ\text{C}$ 下水溶液中标准电极电位的更多数值。此处不再像表 2.2 那样列出 $FU^{\theta}$ 的详细表达式，读者可参照表 2.2 中的示例自行推导。Latimer [12] 编纂了水溶液中标准电极电位的经典数据表，并讨论了如何通过热化学计算以及原电池直接测量来获得这些数值。化学热力学数据表 [13] 可用于快速评估标准电池电位。
+
+ch2 ZH-UNPAIRED [520] 1. E. A. Guggenheim, “The Conceptions of Electrical Potential Differences Between Two Phases and the Individual Activities of Ions,” Journal of Physical Chemistry, 33 (1929), 842-849.
+
+ch2 ZH-UNPAIRED [521] 2. E. A. Guggenheim, Thermodynamics (Amsterdam: North-Holland, 1959).
+
+ch2 ZH-UNPAIRED [523] 4. $V$. Vitagliano and P. A. Lyons, “Diffusion in Aqueous Acetic Acid Solutions,” Journal of the American Chemical Society, 78 (1956), 4538-4542.
+
+ch2 ZH-UNPAIRED [524] 5. W. $H$. Smyrl and C. W. Tobias, “The Effect of Diffusion of a Sparingly Soluble Salt on the EMF of a Cell without Transference,” Electrochimica Acta, 13 (1968), 1581-1589.
+
+ch2 ZH-UNPAIRED [525] 6. William $H$. Smyrl and John Newman, “Potentials of Cells with Liquid Junctions,” Journal of Physical Chemistry, 72 (1968), 4660-4671.
+
+ch2 ZH-UNPAIRED [526] 7. $D$. E. Fenton, J. $M$. Parker, and P. $V$. Wright, “Complexes of Alkali-Metal Ions with Poly(ethylene oxide),” Polymer, 14 (1973), 589.
+
+ch2 ZH-UNPAIRED [527] 8. $S$. Lascaud, $M$. Perrier, A. Vallee, $S$. Besner, J. Prud’homme, and $M$. Armand, “Phase Diagrams and Conductivity Behavior of Poly(ethylene oxide)-Molten Salt Rubbery Electrolytes,” Macromolecules, 27 (1994), 7469-7477.
+
+ch2 ZH-UNPAIRED [528] 9. Yanping Ma, Marc Doyle, Thomas $F$. Fuller, Marca $M$. Doeff, Lutgard C. De Jonghe, and John Newman, “The Measurement of a Complete Set of Transport Properties for a Concentrated Solid Polymer Electrolyte Solution,” Journal of the Electrochemical Society, 142 (1995), 1859-1869.
+
+ch2 ZH-UNPAIRED [529] 10. Danielle $M$. Pesko, Ksenia Timachova, Rajashree Bhattacharya, McKenzie C. Smith, Irune Villaluenga, John Newman, and Nitash P. Balsara, “Negative Transference Numbers in Poly(ethylene oxide)-based Electrolytes,” Journal of the Electrochemical Society, 164 (2017), E3569-E3575. DOI: 10.1149/2.058
+
+ch2 ZH-UNPAIRED [530] 11. Irune Villaluenga, Danielle $M$. Pesko, Ksenia Timachova, Zhange Feng, John Newman, Venkat Srinivasan, and Nitash P. Balsara, “Negative Stefan-Maxwell Diffusion Coefficients and Complete Electrochemical Transport Characterization of Homopolymer and Block Copolymer Electrolytes,” Journal of the E
+
+ch2 ZH-UNPAIRED [531] 12. Wendell $M$. Latimer, The Oxidation States of the Elements and Their Potentials in Aqueous Solutions (Englewood Cliffs, NJ: Prentice-Hall, 1952). Note that Latimer reports $\Phi_{H2|H+} - \Phi_{electrode}$, which is opposite to the international sign convention used in this text.
+
+ch2 ZH-UNPAIRED [532] 13. Donald W. Wagman, William $H$. Evans, Vivian B. Parker, Richard $H$. Schumm, Iva Halow, Sylvia $M$. Bailey, Kenneth L. Churney, and Ralph L. Nuttall, “The NBS Tables of Chemical Thermodynamic Properties,” Journal of Physical and Chemical Reference Data, 11 (1982), supplement 2.
+
+ch2 ZH-UNPAIRED [533] 14. Marcel Pourbaix, Atlas of Electrochemical Equilibria in Aqueous Solutions (Houston: National Association of Corrosion Engineers, 1974).
+
+ch2 ZH-UNPAIRED [534] 15. The chemistry of zinc is actually more complicated; several zinc oxide and hydroxide species exist but have been omitted here for clarity. For more details see James McBreen and Elton J. Cairns, “The Zinc Electrode,” in Heinz Gerischer and Charles W. Tobias, eds., Advances in Electrochemistry an
+
+ch3 EN-UNPAIRED [94] 1. John David Jackson, Classical Electrodynamics, 2nd ed. (New York: Wiley, 1975). 2. James Clerk Maxwell, A Treatise on Electricity and Magnetism, Vol. $I$ (Oxford: Clarendon Press, 1892). 3. $K$. J. Binns and P. J. Lawrenson, Analysis and Computation of Electric and Magnetic Field Problems (New Yo
+
+ch3 ZH-UNPAIRED [94] 1. John David Jackson, Classical Electrodynamics, 2nd ed. (New York: Wiley, 1975).
+
+ch3 ZH-UNPAIRED [95] 2. James Clerk Maxwell, A Treatise on Electricity and Magnetism, Vol. $I$ (Oxford: Clarendon Press, 1892).
+
+ch3 ZH-UNPAIRED [96] 3. $K$. J. Binns and P. J. Lawrenson, Analysis and Computation of Electric and Magnetic Field Problems (New York: Macmillan, 1963).
+
+ch3 ZH-UNPAIRED [97] 4. Sydney Chapman and $T. G$. Cowling, The Mathematical Theory of Non-uniform Gases (Cambridge: University Press, 1939).
+
+ch3 ZH-UNPAIRED [98] 5. William $H$. Smyrl and John Newman, “Potentials of Cells with Liquid Junctions,” Journal of Physical Chemistry, 72 (1968), 4660-4671.
+
+ch4 EN-UNPAIRED [121] Table 4.2 gives values of $\beta$ for uni-univalent electrolytes at $25^\circ\text{C}$. Table 4.3 gives values for 2-1 and 1-2 electrolytes.
+
+ch4 EN-UNPAIRED [346] 29. John Newman, “The Polarized Diffuse Double Layer.” Transactions of the Faraday Society, 61 (1965) 2229-2237.
+
+ch4 ZH-UNPAIRED [121] 表 4.2 给出了 1-1 型电解质在 $25^\circ\text{C}$ 下的 $\beta$ 值，表 4.3 则给出 2-1 型与 1-2 型电解质的相应值。
+
+ch6 EN-UNPAIRED [50] Table 6.1 gives values of $\Delta\Phi$ for the continuous-mixture, restricted-diffusion, and free-diffusion junctions. Table 6.2 gives values of $\Delta\Phi$ for an electrode of the second kind, where AgCl, with a solubility $product^{*}$ of $10^{-10} (mol/liter)^{2}$, diffuses into hydrochloric aci
+
+ch6 ZH-UNPAIRED [50] 表 6.1 给出了连续混合结、受限扩散结与自由扩散结的 $\Delta\Phi$ 值。表 6.2 给出了第二类电极的 $\Delta\Phi$ 值：其中 AgCl 的溶度积为 $10^{-10}(mol/liter)^{2}$，它向各种浓度的盐酸溶液中扩散。
+
+ch6 ZH-UNPAIRED [248] ## 第二部分：电极动力学与界面现象
+
+ch6 ZH-UNPAIRED [249] 分析电化学系统所需的第二个基础电化学领域，是了解界面上发生的过程。本部分论述电化学这一领域的各个方面，特别是双电层结构模型与电极过程动力学。最后，还讨论电动现象与电毛细现象；这些现象在分析电化学系统时虽然常常可以忽略，但它们是电化学与胶体化学的基本组成部分。
+
+ch7 EN-UNPAIRED [198] From this result, show that $\partial\Gamma_{i,d} 2/F z_{i}c_{i\infty}$ ( ) $=$ $\partial q_{2}_{\mu} 1 + e^{z_{i}\phi_{2}} \sum z_{j}^{2}c_{j\infty}$ and that, consequently, in the absence of specific adsorption, the potential $U_{z}$ of zero charge varies with composition as $dU_{z}$ 1 $=$ , $d\mu
+
+ch7 EN-UNPAIRED [199] 7.6 (a) Apply the Debye-Hückel approximation, equation 4.7, to the theory of the diffuse layer, and show that the diffuse-layer capacity is given, in this approximation, by $\epsilon$ C $=$ .
+
+ch7 EN-UNPAIRED [200] $^{d} \lambda$
+
+ch7 ZH-UNPAIRED [198] 由该结果证明：$(\frac{\partial\Gamma_{i,d}}{\partial q_{2}})_{\mu} = \frac{2/F}{1+e^{z_{i}\phi_{2}}}\frac{z_{i}c_{i\infty}}{\sum_{j}z_{j}^{2}c_{j\infty}}$，并由此可知，在没有特性吸附的情况下，零电荷电位 $U_{z}$ 随组成的变化为 $\frac{dU_{z}}{d\mu} = \frac{1}{2zF}$，其中 $U_{z}$ 是相对于对阴离子可逆的参比电极测得的。注意，对于排斥性电位，$\Gamma_{i,d}$ 表现为从双电层中排出的极限量，$\G
+
+ch7 ZH-UNPAIRED [199] 7.6 (a) 将 Debye–Hückel 近似（方程 4.7）应用于分散层理论，并证明在该近似下分散层电容为 $C_{d} = \epsilon/\lambda$。
+
+ch8 EN-UNPAIRED [1] ELECTRODE KINETICS
+
+ch8 EN-UNPAIRED [432] 345-461.
+
+ch9 EN-UNPAIRED [79] $$
+\begin{aligned}
+\frac{\epsilon}{2\mu} \int_{0}^{r_{0}} r^{2} \frac{\partial\Phi}{\partial r} dr &= - \frac{\lambda^{3}q_{2}}{2\mu I_{1}(R_{0})} \int_{0}^{R_{0}} x^{2}I_{1}(x)dx \\
+&= - \frac{\lambda q_{2}r_{0}^{2}}{2\mu} \frac{I_{2}(R_{0})}{I_{1}(R_{0})} = - \frac{\lambda q_{2}r_{0}^{2}}{2\mu} [ 
+
+ch9 EN-UNPAIRED [80] $^{r_{0}} \partial\Phi^{2} \lambda^{2}q_{2}^{2}^{R_{0}}$ $\int$ ( ) rdr $= \int I^{2}(x)x dx$ $_{0} \partial r \epsilon^{2}I_{1}^{2}(R_{0})_{0}^{1}$
+
+ch9 EN-UNPAIRED [81] $$
+\begin{aligned}
+&= \frac{q_{2}^{2}\lambda r_{0}}{\epsilon^{2}} { \frac{I_{0}(R_{0})}{I_{1}(R_{0})} - \frac{R_{0}}{2} [ \frac{I_{0}^{2}(R_{0})}{I_{1}^{2}(R_{0})} - 1]} \\
+&= \frac{q_{2}^{2}r_{0}^{2}}{2\epsilon^{2}} [1 - \frac{I_{0}(R_{0})I_{2}(R_{0})}{I_{1}^{2}(R_{0})} ],
+\end{aligned} \tag{9.32}
+
+
+ch9 EN-UNPAIRED [197] 9.2 Show on the basis of Problem 9.1 that equation 9.55 should be written as $I 2\kappa_{s} \epsilon\zeta dp$ $= E_{z} (\kappa^{0} +$ ) $+$ $\pi r_{0}^{2} r_{0} \mu dz$ and that consequently, for large values of $r_{0}/\lambda$, the streaming potential (equations 9.42 and 9.44) should be written $\m
+
+ch9 EN-UNPAIRED [198] $dp 8\epsilon\zeta Q$ $\pi r^{2}\epsilon\zeta$ $^{0} dz$ Make the corresponding changes in equation 9.49 and in the expressions for pressure drop at zero flow (equation 9.41) and flow at zero pressure drop (equation 9.40).
+
+ch9 EN-UNPAIRED [199] 9.3 Show on the basis of Problem 9.1 that the electrophoretic velocity, equation 9.67, should be written $E_{\infty}\epsilon\zeta$ $-$ $\mu$ $v_{\infty} =$ $\kappa_{s} \epsilon^{2}\zeta^{2}$ $1 + -$ $\kappa r_{0} r_{0}^{2}\kappa\mu$ or, for practical purposes, as equation 9.68. The sedimentation pot
+
+ch9 EN-UNPAIRED [200] $^{z} \kappa$ These equations are written in the form in the text for easier comparison with the corresponding results in Chapter 10.
+
+ch9 EN-UNPAIRED [203] (c) Obtain an estimate of the magnitude of $\nabla_{s} \cdot j_{s}$ from equation 9.62 by using the values $v_{\infty} = 0.3\,\text{cm/s}$, $\lambda = 1\,\text{nm}$, $r_{0} = 20\,\text{\mum}$, $\mu = 0.89$ mPa $s, \kappa_{s}/\lambda = 0.01\,\text{S/cm}$, and $q_{2} = 7 \mu C/cm^{2}$.
+
+ch9 EN-UNPAIRED [205] $\partial\Gamma_{i}$ $+ \nabla \cdot \mathbf{J} = N^{0} - N^{\infty}$, $\partial t^{s}^{is}^{iy}^{iy}$ where $J_{is}$ is the surface flux of species $i, N_{iy}^{0}$ is the normal component of the flux at the surface, involved in faradaic electrode reactions, and $N_{iy}^{\infty}$ is the normal compo
+
+ch9 EN-UNPAIRED [253] Elsevier, 1952), pp. 194-244.
+
+ch9 ZH-UNPAIRED [79] $$
+\begin{aligned}
+\frac{\epsilon}{2\mu} \int_{0}^{r_{0}} r^{2} \frac{\partial\Phi}{\partial r} dr &= - \frac{\lambda^{3}q_{2}}{2\mu I_{1}(R_{0})} \int_{0}^{R_{0}} x^{2}I_{1}(x)dx \\
+&= - \frac{\lambda q_{2}r_{0}^{2}}{2\mu} \frac{I_{2}(R_{0})}{I_{1}(R_{0})} = - \frac{\lambda q_{2}r_{0}^{2}}{2\mu} [ 
+
+ch9 ZH-UNPAIRED [80] $$
+\begin{aligned}
+\int_{0}^{r_{0}} ( \frac{\partial\Phi}{\partial r} )^{2} rdr &= \frac{\lambda^{2}q_{2}^{2}}{\epsilon^{2}I_{1}^{2}(R_{0})} \int_{0}^{R_{0}} I_{1}^{2}(x)x dx \\
+&= \frac{q_{2}^{2}\lambda r_{0}}{\epsilon^{2}} { \frac{I_{0}(R_{0})}{I_{1}(R_{0})} - \frac{R_{0}}{2} [ \frac{I_{0}^{2}(R_{
+
+ch9 ZH-UNPAIRED [196] 9.2 根据习题 9.1 证明：方程 9.55 应写为 $I/(\pi r_{0}^{2}) = E_{z}(\kappa^{0} + 2\kappa_{s}/r_{0}) + (\epsilon\zeta/\mu)(dp/dz)$，因此，当 $r_{0}/\lambda$ 较大时，流动电位（方程 9.42 和 9.44）应写为 $-\mu E_{z}\kappa^{0}/(\epsilon\zeta\,dp/dz) = \pi r_{0}^{4}E_{z}\kappa^{0}/(8\epsilon\zeta Q) = 1$，此时 $I = 0$；而流动电流（方程 9.46）应写为 $I\mu
+
+ch9 ZH-UNPAIRED [197] 对方程 9.49，以及零流量下的压降（方程 9.41）和零压降下的流量（方程 9.40）的表达式作相应的修改。
+
+ch9 ZH-UNPAIRED [198] 9.3 根据习题 9.1 证明：电泳速度（方程 9.67）应写为 $v_{\infty} = (-E_{\infty}\epsilon\zeta/\mu)/[1 + \kappa_{s}/(\kappa r_{0}) - \epsilon^{2}\zeta^{2}/(r_{0}^{2}\kappa\mu)]$，或者在实际应用中写为方程 9.68。沉降电位（方程 9.69）应写为 $E_{z} = 6\pi n v_{\infty}r_{0}\epsilon\zeta/\kappa$。
+
+ch9 ZH-UNPAIRED [202] (c) 取 $v_{\infty} = 0.3\,\text{cm/s}$、$\lambda = 1\,\text{nm}$、$r_{0} = 20\,\mu\text{m}$、$\mu = 0.89$ mPa·s、$\kappa_{s}/\lambda = 0.01\,\text{S/cm}$ 和 $q_{2} = 7\,\mu\text{C/cm}^{2}$，由方程 9.62 估算 $\nabla_{s} \cdot j_{s}$ 的量级。
+
+ch9 ZH-UNPAIRED [203] 9.5 论证界面处某一物种的物质平衡关系：
+
+ch9 ZH-UNPAIRED [204] $\partial\Gamma_{i}/\partial t + \nabla_{s} \cdot \mathbf{J}_{is} = N_{iy}^{0} - N_{iy}^{\infty}$，其中 $J_{is}$ 是物种 $i$ 的表面通量，$N_{iy}^{0}$ 是表面处通量的法向分量，该通量参与法拉第电极反应，而 $N_{iy}^{\infty}$ 是紧靠分散层外侧处通量的法向分量。试用此方程导出方程 9.57。

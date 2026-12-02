@@ -1,0 +1,24 @@
+# build artefacts
+build/
+*.typ
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local / tooling
+.workbuddy-ai/
+.idea/
+.vscode/
+work/
+*.tmp
+
+# the copyrighted source book must never be committed
+*.pdf
+!samples/*.pdf
+!book/*.pdf
+
+# OS
+Thumbs.db
+.DS_Store

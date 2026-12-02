@@ -1,0 +1,38 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  content-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install minimal deps (manifest + markdown checks)
+        run: pip install pymupdf==1.28.2
+      - name: Verify content manifest
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, 'verification')
+          import checks
+          r = checks.check_manifest()
+          print(r)
+          sys.exit(0 if r['status'] == 'PASS' else 1)
+          PY
+      - name: Markdown static checks
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, 'verification')
+          import checks
+          r = checks.check_markdown()
+          print(r.get('stats'))
+          for p in r.get('problems', []):
+              print('PROBLEM:', p)
+          sys.exit(0 if r['status'] == 'PASS' else 1)
+          PY

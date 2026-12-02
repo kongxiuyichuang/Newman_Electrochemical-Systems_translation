@@ -1,0 +1,27 @@
+{
+  "manifest": {
+    "status": "PASS",
+    "checked": 468,
+    "problems": []
+  },
+  "markdown": {
+    "status": "PASS",
+    "stats": {
+      "chapters": 27,
+      "displays": 1448,
+      "tags": 1315,
+      "images": 131
+    },
+    "problems": [],
+    "warnings": []
+  },
+  "build": {
+    "status": "PASS",
+    "pdf": "build/chapters_pdf/ch13_zh.pdf",
+    "pages": 17,
+    "stdout": [
+      "ch13: 17 pages, 0.49 MB"
+    ]
+  },
+  "overall": "PASS"
+}
