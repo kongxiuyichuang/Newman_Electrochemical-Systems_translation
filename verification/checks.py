@@ -38,7 +38,8 @@ def sha256(path):
 
 
 def manifest_files():
-    pats = ['README.md', 'LICENSE*', 'NOTICE.md', 'electrochemistry_glossary.json',
+    pats = ['README.md', 'LICENSE*', 'NOTICE.md', 'requirements.txt',
+            'electrochemistry_glossary.json',
             'docs/*.md', 'scripts/*.py', 'translated_zh/*.md', 'images/*.png',
             'extracted_en/*.md', 'reports/**/*', 'samples/*.pdf', 'book/*.pdf']
     out = []

@@ -294,7 +294,7 @@ $$
 
 （对于 Tafel 动力学，在给定 $I$ 值的情况下， $a i_{0}$ 的变化只会给 $\Phi_{1} - \Phi_{2}$ 增加一个常数，而不会以其他方式影响电流分布或电位分布。还要记住，这里取为零的 $U$ 也会给 $\Phi_{1} - \Phi_{2}$ 增加一个常数。）根据欧姆定律，曲线的斜率给出流经基体或孔隙溶液的电流密度。因此， $\Phi_{1}$ 或 $\Phi_{2}$ 的二阶导数与局部反应速率有关，即电流由一相转移到另一相的速率。差值 $\Phi_{1} - \Phi_{2}$ 也通过极化方程给出这一反应速率。
 
-![Figure 22.4: Potential distributions for Tafel polarization with σ = κ. Here β = alphaaF/RT (or -alphacF/RT for cathodic currents). Source: Newman and Tiedemann 1975.[1] Reproduced with permission of the American Institute of Chemical Engineers.](images/Figure_22_4.png)
+![Figure 22.4: Potential distributions for Tafel polarization with $\sigma = \kappa$. Here $\beta = \alpha_{a}F/R T$ (or $-\alpha_{c}F/R T$ for cathodic currents). Source: Newman and Tiedemann 1975.[1] Reproduced with permission of the American Institute of Chemical Engineers.](images/Figure_22_4.png)
 
 电极中的总电位损失是动力学（或表面）过电位与欧姆电位降之和，它等于集流体处基体中的电位 $\Phi_{1}$ 与孔口处孔隙溶液中的电位 $\Phi_{2}$ 之差（在方程 22.22 中 $\Phi_{2}$ 实际上取为零）。对于线性极化，该损失可以表示为
 
@@ -314,7 +314,7 @@ $$
 
 其中 $V = \Phi_{1} - \Phi_{2} - U$ ， $\Phi_{1}$ 取背板金属处的值， $\Phi_{2}$ 取电极溶液侧 $x = 0$ 处的值。另一方面，方程 22.28 则是不加这些限制、但只限于线性近似的结果。
 
-![Figure 22.5: Potential of the metal backing plate as it depends on δ. Here $\beta = \alpha_{a}F/R T$ (or $-\alpha_{c}F/R T$ for cathodic currents). Source: Newman and Tobias 1962.[11] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_5.png)
+![Figure 22.5: Potential of the metal backing plate as it depends on $\delta$. Here $\beta = \alpha_{a}F/R T$ (or $-\alpha_{c}F/R T$ for cathodic currents). Source: Newman and Tobias 1962.[11] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_5.png)
 
 ## 22.3 传质
 
@@ -502,7 +502,7 @@ Newman 探讨了 $\rho_{+}/\rho_{s}$ 和 $\rho_{r}L_{r}/\rho_{s}L_{s}$ 的其他
 
 Fuller等人[29]、Thomas等人[30]以及Fellner和Newman[31]还给出了更多优化方面的实例。
 
-![Figure 22.11: Specific energy versus average specific power. For three of the curves, the electrode thickness and porosity are optimized at the values of T given. For the envelope curve, the electrode thickness and porosity are optimized for each point on the curve. Here ρ+/rhos = b = 1. Source: Newman 1995.[27] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_11.png)
+![Figure 22.11: Specific energy versus average specific power. For three of the curves, the electrode thickness and porosity are optimized at the values of $T$ given. For the envelope curve, the electrode thickness and porosity are optimized for each point on the curve. Here $\rho_{+}/\rho_{s} = b = 1$. Source: Newman 1995.[27] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_11.png)
 
 电池夹层模型：多孔电极行为分析所涉及因素的复杂性，使得必须借助计算机。前面几节讨论的单个电池电极模型可以推广到同时处理电池的两个电极，从而给出更符合实际的处理，而不必在假定另一电极所在的部位引入人为边界条件。下一节我们将以使用熔融电解质的锂合金/硫化铁电池为例说明电池夹层模型；但一般而言，我们关心的是电位与组成的空间分布，以及电池电位和温度的整体瞬态行为。图 22.12 示出了电池夹层的示意图，左侧为负极，中间为隔膜，右侧为正极。
 
@@ -554,7 +554,7 @@ $$
 
 图 22.18 示出了按 X 相机制放电时 FeS 电极中某一放电时刻各相的体积分数。这里可以看到两个反应前沿：第一个反应的前沿约在 $0.077\,\text{cm}$ 处，第二个反应的前沿约在 $0.01\,\text{cm}$ 处。初始孔隙率约为 0.5，第一次反应后降至约 0.29，第二次反应后降至约 0.06。然而，在第一个反应的反应前沿处，孔隙率在极短的距离内急剧下降到很小的值。这是由于计算得到 KCl 在正极中沉淀，它使放电电位显著下降，最终导致模型预测放电终止。
 
-![Figure 22.17: Comparison of model and experimental results for the potential of the FeS2 electrode in a LiAl-FeS2 cell, relative to a LiAl (α-β) reference electrode (450°C, 50mA/cm2, x⁰LiCl = 0.68). The reversible, thermodynamic potential is also shown in order to display more clearly the losses of the system. Source: Bernardi and Newman 1987.[35] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_17.png)
+![Figure 22.17: Comparison of model and experimental results for the potential of the $\mathrm{FeS_{2}}$ electrode in a $\mathrm{LiAl}$–$\mathrm{FeS_{2}}$ cell, relative to a $\mathrm{LiAl}$ ($\alpha$–$\beta$) reference electrode (450 °C, $50\,\text{mA/cm}^{2}$, $x_{\mathrm{LiCl}}^{0} = 0.68$). The reversible, thermodynamic potential is also shown in order to display more clearly the losses of the system. Source: Bernardi and Newman 1987.[35] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_17.png)
 
 ![Figure 22.18: Volume fraction of solid phases and electrolyte in the positive electrode of LiAl-FeS cell discharging by the X-phase mechanism. Source: Bernardi et al. 1981.[33] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_18.png)
 
@@ -568,7 +568,7 @@ Johnson 和 Newman[40] 已经指出，在某些情况下，多孔电极对电位
 
 Johnson 和 Newman 还证明，离子在多孔高比表面积碳电极上的特性吸附可用于实现可溶物种的分离或浓缩。通过在规定的时间间隔内交替改变所加电位，NaCl 溶液可在吸附周期中脱盐，并在脱附周期中浓缩。这种技术构成了一种新的分离手段。它也可用于 $Zn^{2+}$ 和 $Pb^{2+}$ 之类难以电镀的离子。
 
-![Figure 22.19: Comparison of experimental and theoretical results for potentiostatic double layer charging of porous PbO2 electrodes. Area = 241cm2, L =0.095cm, temperature = 28°C. ◾: freshly prepared PbO2 electrode, DeltaV = 2.51mV, λ = 1.33, aC =23.33F/cm3; •: cycled PbO2 electrode, DeltaV = 1.52mV, λ = 0.768, aC =26F/cm3. (λ is a ratio of the external resistance, Omegacm2, to L/κ.) Solid curves are theoretical. Source: Tiedemann and Newman 1975.[43] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_19.png)
+![Figure 22.19: Comparison of experimental and theoretical results for potentiostatic double layer charging of porous $\mathrm{PbO_{2}}$ electrodes. Area = $241\,\text{cm}^{2}$, $L = 0.095\,\text{cm}$, temperature = 28 °C. ◾: freshly prepared $\mathrm{PbO_{2}}$ electrode, $\Delta V = 2.51\,\text{mV}$, $\lambda = 1.33$, $aC = 23.33\,\text{F/cm}^{3}$; •: cycled $\mathrm{PbO_{2}}$ electrode, $\Delta V = 1.52\,\text{mV}$, $\lambda = 0.768$, $aC = 26\,\text{F/cm}^{3}$. ($\lambda$ is a ratio of the external resistance, $\Omega\,\text{cm}^{2}$, to $L/\kappa$.) Solid curves are theoretical. Source: Tiedemann and Newman 1975.[43] Reproduced with permission of The Electrochemical Society, Inc.](images/Figure_22_19.png)
 
 双电层电容器也用于储能。它们响应时间短，且不会因吸附过程而明显劣化，但与许多电池相比，其储能能力有限。
 

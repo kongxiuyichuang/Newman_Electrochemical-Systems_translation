@@ -30,7 +30,7 @@ python verification/checks.py --manifest
 - overall: **PASS**
 
 ## manifest: PASS
-- checked: `466`
+- checked: `470`
 
 ## markdown: PASS
 - stats: `{'chapters': 27, 'displays': 1448, 'tags': 1315, 'images': 131}`
@@ -58,7 +58,7 @@ python verification/checks.py --manifest
 
 - 运行时间：见 `verification/results/latest.json` 的文件时间
 - 总体：**PASS**
-- L1：466 个文件全部匹配
+- L1：470 个文件全部匹配
 - L2：27 章、1448 个行间公式、1315 个式号、131 处图片引用，**0 项问题**
 - L3：`build/chapters_pdf/ch13_zh.pdf` 编译成功，17 页
 - CI：`.github/workflows/checks.yml` 在每次 push / PR 时执行 L1+L2（L3 需要字体与 typst，留给本地或发布流程）

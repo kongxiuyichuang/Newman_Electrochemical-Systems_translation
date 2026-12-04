@@ -234,7 +234,7 @@ $$
 
 在本节中，被调制的是圆盘转速。也可以改为调制电极电位或电流 (甚至可在不同的频率下)。这里的恒电位控制是指 $\tilde{V} = 0$，并以 $\tilde{i}_{n}$ 测量响应；恒电流控制则指 $\tilde{i}_{n} = 0$，并以 $\tilde{V}$ 测量响应。这里电化学反应涉及两种物种，可以通过把稳态电极电位设得很正或很负来只关注其中之一。图 24.5 给出恒电流控制下、极限电流一半处的实测响应：A 部分为响应的相位角， $B$ 部分为响应的幅值除以极低频率下的幅值。(图注：支持电解质为 $1\,\text{M}$ KCl，Sc $= 1200, \Omega = 120\,\text{rpm}$ ；(a) 相移与无量纲频率，(b) 归一化振幅与无量纲频率。)
 
-![Figure 24.5: Comparison between the theoretical curve from equation 24.23 and the experimental data in galvanostatic mode. The data were obtained with the Fe(CN)-63/Fe(CN)-64 system at in = 0.5 ilim. Supporting](images/Figure_24_5.png)
+![Figure 24.5: Comparison between the theoretical curve from equation 24.23 and the experimental data in galvanostatic mode. The data were obtained with the $\mathrm{Fe(CN)_{6}^{3-}}/\mathrm{Fe(CN)_{6}^{4-}}$ system at $\tilde{i}_{n} = 0.5\,i_{\lim}$. Supporting electrolyte is $1\,\text{M}$ KCl, $\mathrm{Sc} = 1200$, $\overline{\Omega} = 120\,\text{rpm}$. (a) phase shift versus dimensionless frequency, (b) normalized amplitude versus dimensionless frequency.](images/Figure_24_5.png)
 
 值得注意的是，理论与实验能够相互吻合，即使幅值降低到原来的 1/2000。用于表示理论的方程为
 
